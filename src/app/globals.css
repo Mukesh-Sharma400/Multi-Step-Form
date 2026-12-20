@@ -1,3 +1,38 @@
+:root {
+  color-scheme: dark;
+  --page: #0b1f45;
+  --raised: #132c5c;
+  --line: #6f86b5;
+  --faint-line: #2c467a;
+  --text: #f3f6fc;
+  --muted: #b4c3e2;
+  --amber: #ffb938;
+  --amber-hover: #ffcb66;
+  --ink: #0b1f45;
+  --ink-muted: #4a3a12;
+  --error: #ffa49b;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
-  background: #eef5ff;
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+}
+
+:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
 }
